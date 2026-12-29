@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="sr-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SLC Skin Longevity Club</title>
+<meta name="claude:search" content="Sajt za SLC – Skin Longevity Club, premium klub za negu kože na Vračaru u Beogradu. Šest stranica: početna, tretmani (biološki tretmani lica, tretmani aparatima, dodatak), cenovnik, članstvo sa tri nivoa, o klubu sa pitanjima, i kontakt. Bordo i slonovača, minimalan dizajn sa logom u krugu. Sajt kozmetičkog salona.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"><style>/* Plan: slonovača + bordo iz logoa; krug kao jedini motiv; mnogo vazduha, tanke linije, leva osa. */
+:root{--ivory:#FBF7F3;--paper:#F3ECE4;--bordo:#5E2129;--bordo-deep:#451619;--ink:#2B1B1C;--muted:#7A6A66;--line:#DCCFC4;
+--display:"Cormorant Garamond","Times New Roman",serif;--body:"Jost","Helvetica Neue",Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{background:var(--ivory);color:var(--ink);font:300 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.08;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font:400 12px/1 var(--body);letter-spacing:.28em;text-transform:uppercase;color:var(--bordo)}
+.btn{display:inline-block;padding:14px 28px;border:1px solid var(--bordo);background:var(--bordo);color:var(--ivory);font:400 13px/1 var(--body);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover{background:var(--bordo-deep)}
+.btn.ghost{background:transparent;color:var(--bordo)}
+.btn.ghost:hover{background:var(--bordo);color:var(--ivory)}
+.btn.light{background:var(--ivory);color:var(--bordo);border-color:var(--ivory)}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--bordo);outline-offset:3px}
+section{padding:88px 0}
+.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+@media (max-width:700px){section{padding:56px 0}body{font-size:16px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{position:sticky;top:0;z-index:5;background:rgba(251,247,243,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand svg{width:44px;height:44px}
+.brand span{font:400 12px/1.3 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--bordo)}
+.nav nav{display:flex;gap:26px;align-items:center}
+.nav nav a{font:400 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--ink);padding:6px 0;border-bottom:1px solid transparent;white-space:nowrap}
+.nav nav a:hover,.nav nav a.on{color:var(--bordo);border-bottom-color:var(--bordo)}
+.nav nav a.btn{color:var(--ivory);padding:11px 20px;border:1px solid var(--bordo)}
+@media (max-width:960px){.nav{flex-wrap:wrap;padding:10px 0 0}.nav nav{width:100%;overflow-x:auto;gap:22px;padding:4px 0 10px}.nav nav a.btn{display:none}}
+.hero{padding:72px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(42px,6vw,80px);margin:22px 0 24px;letter-spacing:-.01em}
+.hero h1 em,.ph h1 em{color:var(--bordo);font-style:italic}
+.hero p{max-width:34em;color:var(--muted);font-size:19px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.seal{position:relative;aspect-ratio:1;max-width:420px;width:100%;justify-self:center}
+.seal svg{position:absolute;inset:0;width:100%;height:100%}
+.seal .logo{inset:19%;width:62%;height:62%}
+.seal .ring{animation:spin 80s linear infinite}
+.seal text{font:400 10.5px var(--body);letter-spacing:.34em;fill:var(--bordo);text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.seal{max-width:280px;order:-1}.hero{padding-top:36px}}
+.ph{padding:72px 0 56px}
+.ph h1{font-size:clamp(40px,5.4vw,68px);margin:18px 0 20px;max-width:16em}
+.ph p{max-width:38em;color:var(--muted);font-size:19px}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:52px}
+.head h2,.h2{font-size:clamp(32px,4.2vw,50px);margin-top:16px}
+.head p{color:var(--muted);max-width:32em}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.pillars div{border-top:1px solid var(--bordo);padding-top:22px}
+.pillars h3{font-size:34px;font-style:italic;color:var(--bordo);margin-bottom:10px}
+.pillars p{font-size:16.5px}
+@media (max-width:900px){.head{grid-template-columns:1fr;margin-bottom:40px}.pillars{grid-template-columns:1fr;gap:32px}}
+.doors{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.door{display:flex;flex-direction:column;gap:12px;padding:32px 28px;border:1px solid var(--line);background:var(--ivory);text-decoration:none;transition:border-color .2s}
+.door:hover{border-color:var(--bordo)}
+.door h3{font-size:28px;color:var(--bordo)}
+.door p{font-size:15.5px;color:var(--ink);flex:1}
+.door span{font:400 12px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--bordo)}
+@media (max-width:1000px){.doors{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.doors{grid-template-columns:1fr}}
+.tr{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);background:var(--ivory)}
+.menu+.draft{margin-top:18px}
+.tr article{padding:32px 28px 36px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.k{font:400 11px/1 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.tr h3{font-size:29px;margin:14px 0 10px;color:var(--bordo)}
+.tr p{font-size:15.5px}
+.note{margin-top:28px;font-size:15.5px;color:var(--muted);max-width:46em}
+.draft{display:inline-block;margin-top:22px;padding:6px 12px;border:1px dashed currentColor;font:400 11px/1.4 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.tr4{grid-template-columns:repeat(4,1fr)}.tr2{grid-template-columns:1fr 1fr}
+@media (max-width:1000px){.tr,.tr4{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.tr,.tr4,.tr2{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.two p{color:var(--muted);max-width:30em;margin-top:18px}
+.menu{list-style:none;padding:0;border-top:1px solid var(--bordo)}
+.menu li{display:grid;grid-template-columns:1fr auto auto;gap:6px 24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.menu b{font:400 25px/1.2 var(--display)}
+.menu small{grid-column:1/-1;color:var(--muted);font-size:15px}
+.menu span{font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+.menu i{grid-column:3;font:400 21px var(--display);font-style:normal;color:var(--bordo);white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th{font:400 11px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--bordo);text-align:left;padding:0 0 12px;border-bottom:1px solid var(--bordo)}
+td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.pl td:nth-child(2),.pl td:nth-child(3),.pl th:nth-child(2),.pl th:nth-child(3){white-space:nowrap;text-align:right;padding-left:20px;font-variant-numeric:tabular-nums}
+.pl td:nth-child(2){color:var(--muted)}.pl td:nth-child(3){color:var(--bordo)}
+.pl tr.g td{font:400 24px/1.2 var(--display);color:var(--ink);padding-top:34px;border-bottom:1px solid var(--bordo)}
+.pl.pl2 td:nth-child(2){color:var(--bordo)}
+.pl td small{display:block;margin-top:4px;color:var(--muted);font-size:14.5px;white-space:normal;max-width:44em}
+.pl4 td:nth-child(n+2),.pl4 th:nth-child(n+2){white-space:nowrap;text-align:right;padding-left:20px;font-variant-numeric:tabular-nums}
+.pl4 td:nth-child(n+2){color:var(--bordo)}
+.sub{font:400 24px/1.2 var(--display);margin:44px 0 14px}
+.memnote{margin-top:26px;font-size:15px;color:#E3D2CC;max-width:52em}
+.minterm{margin-top:22px;font:400 12px/1.4 var(--body);letter-spacing:.2em;text-transform:uppercase;color:#E7C9C2}
+.minterm+.inc{margin-top:30px}
+@media (max-width:900px){.two{grid-template-columns:1fr;gap:32px}}
+.mem{background:var(--bordo);color:var(--ivory)}
+.mem .eyebrow,.mem .k{color:#E7C9C2}
+.mem .head p{color:#E3D2CC}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tier{border:1px solid rgba(251,247,243,.35);padding:32px 28px;display:flex;flex-direction:column;gap:14px}
+.tier h3{font-size:38px;font-style:italic}
+.tier>p{font-size:15.5px;color:#EFE3DE}
+.tier ul{list-style:none;padding:14px 0 0;border-top:1px solid rgba(251,247,243,.35);display:grid;gap:9px;font-size:15.5px;flex:1;align-content:start}
+.tier li::before{content:"○ ";color:#E7C9C2}
+.tier .price{font:400 30px/1 var(--display);padding-top:14px;border-top:1px solid rgba(251,247,243,.35)}
+.tier .hd{display:grid;grid-template-columns:1fr auto;align-items:start;gap:4px 14px}
+.tier .hd s{font:300 14.5px/1 var(--body);color:#E7C9C2;white-space:nowrap;padding-top:8px;text-decoration-thickness:1px}
+.tier .hd b{grid-column:1/-1;justify-self:end;font:400 32px/1 var(--display);white-space:nowrap}
+.tier .hd small{grid-column:1/-1;justify-self:end;font:300 12.5px/1 var(--body);color:#E7C9C2;letter-spacing:.06em}
+.tier .price small{font:300 13px var(--body);color:#E7C9C2;letter-spacing:.06em}
+.inc{margin-top:40px;display:grid;grid-template-columns:auto 1fr;gap:16px 36px;align-items:baseline}
+.inc h3{font-size:26px}
+.inc ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;font-size:15.5px}
+.inc li::before{content:"○ ";color:#E7C9C2}
+.mem .draft{color:#EFE3DE}
+@media (max-width:900px){.tiers{grid-template-columns:1fr}.inc{grid-template-columns:1fr}}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);counter-reset:s}
+.steps li{counter-increment:s;padding:28px 24px 8px 0;border-top:1px solid var(--bordo);position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--bordo);color:var(--ivory);font:400 20px/1 var(--display);position:absolute;top:-19px;left:0}
+.steps h3{font-size:25px;margin:14px 0 8px}
+.steps p{font-size:15.5px;color:var(--muted)}
+@media (max-width:900px){.steps{grid-template-columns:1fr;gap:36px}.steps li{padding-right:0}}
+.slot{border:1px dashed var(--line);padding:28px;color:var(--muted);font-style:italic;font-size:15px}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font:400 24px/1.25 var(--display)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--bordo);font:300 26px/1 var(--body)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:12px;color:var(--muted);max-width:40em}
+dl{display:grid;grid-template-columns:auto 1fr;gap:14px 28px;border-top:1px solid var(--bordo);padding-top:24px}
+dt{font:400 11px/1.9 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--bordo)}
+dd{font:400 22px/1.3 var(--display)}
+dd.todo{font:300 15px/1.6 var(--body);color:var(--muted);font-style:italic}
+.close{background:var(--bordo);color:var(--ivory);text-align:left}
+.close .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.close h2{font-size:clamp(30px,4vw,46px)}
+footer{padding:36px 0;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.view{display:none}.view.on{display:block}</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="slc" viewBox="36 36 328 328">
+<circle cx="200" cy="200" r="162" fill="none" stroke="#5e2129" stroke-width="1"/>
+<circle cx="200" cy="200" r="150" fill="#5e2129"/>
+<g transform="translate(16 83) scale(0.92) skewX(-12) translate(30 0)">
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(0.00 0.00)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(0.32 -0.32)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(0.63 -0.63)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(0.94 -0.94)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(1.26 -1.26)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(1.57 -1.57)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(1.89 -1.89)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(2.20 -2.20)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(2.52 -2.52)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(2.83 -2.83)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M 148.0 77.6 C 136.3 75.7, 123.5 79.9, 118 92 C 108 114, 150 132, 152 160 C 154 192, 112 206, 92 188 C 76 172, 104 158, 134 138 C 176 110, 206 66, 204 40 C 203 24, 188 30, 184 56 C 180 84, 180 120, 182 148 C 184 168, 198 166, 212 152 C 226 138, 244 126, 258 130 C 240 122, 222 140, 228 158 C 234 176, 276 168, 330 152" transform="translate(3.15 -3.15)" fill="none" stroke="#fbf7f3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+<path d="M56.742500000000014 398.12Q55.54250000000002 398.12 54.44750000000002 397.7525Q53.35250000000001 397.385 52.72250000000002 396.8L53.27750000000002 395.63Q53.87750000000002 396.155 54.80750000000002 396.5Q55.73750000000002 396.845 56.742500000000014 396.845Q57.65750000000001 396.845 58.22750000000001 396.635Q58.797500000000014 396.425 59.06750000000001 396.0575Q59.33750000000001 395.69 59.33750000000001 395.225Q59.33750000000001 394.685 58.985000000000014 394.355Q58.632500000000014 394.025 58.070000000000014 393.8225Q57.507500000000014 393.62 56.83250000000001 393.47Q56.15750000000001 393.32 55.475000000000016 393.1175Q54.79250000000002 392.915 54.23000000000002 392.6Q53.66750000000002 392.285 53.32250000000002 391.75250000000005Q52.97750000000001 391.22 52.97750000000001 390.38Q52.97750000000001 389.57 53.405000000000015 388.8875Q53.83250000000002 388.205 54.725000000000016 387.7925Q55.617500000000014 387.38 56.99750000000002 387.38Q57.912500000000016 387.38 58.812500000000014 387.62Q59.71250000000001 387.86 60.37250000000002 388.31L59.87750000000001 389.51Q59.202500000000015 389.06 58.452500000000015 388.85749999999996Q57.702500000000015 388.655 56.99750000000002 388.655Q56.11250000000002 388.655 55.54250000000002 388.88Q54.97250000000002 389.105 54.71000000000002 389.48Q54.44750000000002 389.855 54.44750000000002 390.32Q54.44750000000002 390.875 54.80000000000002 391.20500000000004Q55.15250000000002 391.535 55.71500000000002 391.73Q56.27750000000002 391.925 56.952500000000015 392.0825Q57.62750000000001 392.24 58.31000000000002 392.435Q58.992500000000014 392.63 59.555000000000014 392.945Q60.117500000000014 393.26 60.46250000000002 393.78499999999997Q60.80750000000002 394.31 60.80750000000002 395.135Q60.80750000000002 395.93 60.37250000000002 396.6125Q59.937500000000014 397.295 59.030000000000015 397.7075Q58.12250000000002 398.12 56.742500000000014 398.12Z M70.9175 395.465 70.8425 393.635 76.79750000000001 387.5H78.50750000000001L73.9025 392.36L73.06250000000001 393.29ZM69.59750000000001 398.0V387.5H71.09750000000001V398.0ZM77.03750000000001 398.0 72.7325 392.99 73.73750000000001 391.88 78.7925 398.0Z M86.9825 398.0V387.5H88.4825V398.0Z M98.2325 398.0V387.5H99.4625L106.4075 396.125H105.7625V387.5H107.2625V398.0H106.0325L99.0875 389.375H99.7325V398.0Z M127.64750000000001 398.0V387.5H129.1475V396.695H134.8325V398.0Z M147.8975 398.12Q146.69750000000002 398.12 145.67000000000002 397.71500000000003Q144.6425 397.31 143.8925 396.5825Q143.1425 395.855 142.72250000000003 394.88Q142.3025 393.905 142.3025 392.75Q142.3025 391.595 142.72250000000003 390.62Q143.1425 389.645 143.8925 388.9175Q144.6425 388.19 145.66250000000002 387.78499999999997Q146.6825 387.38 147.8975 387.38Q149.0975 387.38 150.11 387.77750000000003Q151.1225 388.175 151.88 388.90250000000003Q152.63750000000002 389.63 153.05 390.605Q153.4625 391.58 153.4625 392.75Q153.4625 393.92 153.05 394.895Q152.63750000000002 395.87 151.88 396.59749999999997Q151.1225 397.325 150.11 397.72249999999997Q149.0975 398.12 147.8975 398.12ZM147.8975 396.785Q148.7675 396.785 149.51 396.485Q150.2525 396.185 150.8 395.6375Q151.3475 395.09 151.655 394.355Q151.9625 393.62 151.9625 392.75Q151.9625 391.88 151.655 391.145Q151.3475 390.41 150.8 389.8625Q150.2525 389.315 149.51 389.015Q148.7675 388.715 147.8975 388.715Q147.01250000000002 388.715 146.27 389.015Q145.5275 389.315 144.97250000000003 389.8625Q144.41750000000002 390.41 144.11 391.145Q143.8025 391.88 143.8025 392.75Q143.8025 393.62 144.11 394.355Q144.41750000000002 395.09 144.97250000000003 395.6375Q145.5275 396.185 146.27 396.485Q147.01250000000002 396.785 147.8975 396.785Z M162.3575 398.0V387.5H163.5875L170.5325 396.125H169.8875V387.5H171.3875V398.0H170.1575L163.2125 389.375H163.8575V398.0Z M185.8775 398.12Q184.6625 398.12 183.64249999999998 397.72249999999997Q182.6225 397.325 181.8725 396.59749999999997Q181.1225 395.87 180.7025 394.895Q180.2825 393.92 180.2825 392.75Q180.2825 391.58 180.7025 390.605Q181.1225 389.63 181.88 388.90250000000003Q182.6375 388.175 183.6575 387.77750000000003Q184.6775 387.38 185.9075 387.38Q187.1525 387.38 188.1875 387.78499999999997Q189.2225 388.19 189.9425 389.0L189.0125 389.93Q188.3675 389.3 187.61 389.0075Q186.8525 388.715 185.9675 388.715Q185.0675 388.715 184.29500000000002 389.015Q183.5225 389.315 182.96 389.855Q182.3975 390.395 182.09 391.1375Q181.7825 391.88 181.7825 392.75Q181.7825 393.605 182.09 394.34749999999997Q182.3975 395.09 182.96 395.6375Q183.5225 396.185 184.28750000000002 396.485Q185.0525 396.785 185.9525 396.785Q186.7925 396.785 187.565 396.52250000000004Q188.3375 396.26 188.9975 395.645L189.8525 396.785Q189.0725 397.445 188.03 397.7825Q186.9875 398.12 185.8775 398.12ZM189.8525 396.785 188.4125 396.59V392.69H189.8525Z M199.3175 398.0V387.5H206.72750000000002V388.805H200.8175V396.695H206.9375V398.0ZM200.6825 393.305V392.03H206.0825V393.305Z M218.9975 398.0 214.37750000000003 387.5H215.9975L220.2425 397.19H219.3125L223.5875 387.5H225.0875L220.48250000000002 398.0Z M233.2475 398.0V387.5H234.7475V398.0Z M246.5825 398.0V388.805H242.98250000000002V387.5H251.66750000000002V388.805H248.06750000000002V398.0Z M262.4375 398.0V393.98L262.78249999999997 394.91L258.2675 387.5H259.8725L263.66749999999996 393.755H262.7975L266.60749999999996 387.5H268.0925L263.5925 394.91L263.9225 393.98V398.0Z M291.53749999999997 398.12Q290.3375 398.12 289.325 397.72249999999997Q288.3125 397.325 287.57 396.59749999999997Q286.8275 395.87 286.4075 394.895Q285.9875 393.92 285.9875 392.75Q285.9875 391.58 286.4075 390.605Q286.8275 389.63 287.5775 388.90250000000003Q288.3275 388.175 289.34 387.77750000000003Q290.35249999999996 387.38 291.5525 387.38Q292.7675 387.38 293.79499999999996 387.7925Q294.8225 388.205 295.54249999999996 389.015L294.5675 389.96Q293.9675 389.33 293.2175 389.0225Q292.4675 388.715 291.6125 388.715Q290.72749999999996 388.715 289.96999999999997 389.015Q289.2125 389.315 288.65749999999997 389.855Q288.10249999999996 390.395 287.79499999999996 391.1375Q287.4875 391.88 287.4875 392.75Q287.4875 393.62 287.79499999999996 394.3625Q288.10249999999996 395.105 288.65749999999997 395.645Q289.2125 396.185 289.96999999999997 396.485Q290.72749999999996 396.785 291.6125 396.785Q292.4675 396.785 293.2175 396.4775Q293.9675 396.17 294.5675 395.525L295.54249999999996 396.47Q294.8225 397.28 293.79499999999996 397.7Q292.7675 398.12 291.53749999999997 398.12Z M304.1375 398.0V387.5H305.6375V396.695H311.3225V398.0Z M323.9975 398.12Q321.9275 398.12 320.7425 396.935Q319.5575 395.75 319.5575 393.47V387.5H321.0575V393.41Q321.0575 395.165 321.83 395.975Q322.60249999999996 396.785 324.0125 396.785Q325.4375 396.785 326.21000000000004 395.975Q326.9825 395.165 326.9825 393.41V387.5H328.4375V393.47Q328.4375 395.75 327.26 396.935Q326.0825 398.12 323.9975 398.12Z M338.11249999999995 398.0V387.5H342.8225Q344.6375 387.5 345.61249999999995 388.22749999999996Q346.5875 388.955 346.5875 390.215Q346.5875 391.07 346.205 391.655Q345.8225 392.24 345.1775 392.555Q344.53249999999997 392.87 343.78249999999997 392.87L344.05249999999995 392.42Q344.9525 392.42 345.6425 392.735Q346.3325 393.05 346.73749999999995 393.6575Q347.1425 394.265 347.1425 395.165Q347.1425 396.515 346.13 397.2575Q345.11749999999995 398.0 343.12249999999995 398.0ZM339.61249999999995 396.785H343.06249999999994Q344.30749999999995 396.785 344.9675 396.365Q345.62749999999994 395.945 345.62749999999994 395.045Q345.62749999999994 394.13 344.9675 393.71000000000004Q344.30749999999995 393.29 343.06249999999994 393.29H339.47749999999996V392.075H342.68749999999994Q343.8275 392.075 344.4575 391.655Q345.0875 391.235 345.0875 390.395Q345.0875 389.555 344.4575 389.135Q343.8275 388.715 342.68749999999994 388.715H339.61249999999995Z" fill="#5e2129"/>
+<path d="M180.0 421.78Q180.0 422.1 179.94 422.44Q179.76000000000002 423.44 179.07 424.27Q178.38 425.1 177.37 425.59000000000003Q176.36 426.08 175.22 426.08Q174.66 426.08 173.96 426.02Q173.70000000000002 426.0 173.35000000000002 425.98Q173.0 425.96 172.6 425.96L171.32 425.98Q171.0 426.0 170.42000000000002 426.0Q170.36 426.0 170.37 425.88Q170.38 425.76 170.42000000000002 425.76Q171.34 425.76 171.68 425.48Q172.02 425.2 172.18 424.34L173.82 415.08Q173.88 414.72 173.88 414.5Q173.88 414.04 173.61 413.89Q173.34 413.74 172.6 413.74Q172.54000000000002 413.74 172.55 413.62Q172.56 413.5 172.6 413.5L173.54000000000002 413.52Q174.3 413.56 174.74 413.56Q175.08 413.56 175.37 413.53999999999996Q175.66 413.52 175.88 413.5Q176.46 413.44 176.92000000000002 413.44Q178.44 413.44 179.22 414.01Q180.0 414.58 180.0 415.56Q180.0 415.86 179.94 416.16Q179.70000000000002 417.28 178.75 418.07Q177.8 418.86 176.26000000000002 419.22L176.5 418.94Q178.12 418.94 179.06 419.72Q180.0 420.5 180.0 421.78ZM175.20000000000002 415.22 174.52 419.08 173.96 418.92Q174.74 418.98 175.32 418.98Q176.66 418.98 177.48000000000002 418.19Q178.3 417.4 178.54000000000002 416.14Q178.62 415.82 178.62 415.46Q178.62 414.66 178.11 414.21000000000004Q177.6 413.76 176.56 413.76Q175.92000000000002 413.76 175.64000000000001 414.03999999999996Q175.36 414.32 175.20000000000002 415.22ZM178.36 422.72Q178.44 422.32 178.44 421.9Q178.44 420.74 177.76 420.1Q177.08 419.46 175.72 419.44Q174.82 419.4 173.92000000000002 419.54L174.46 419.32L173.58 424.42Q173.52 424.72 173.52 424.92Q173.52 425.34 173.83 425.52Q174.14000000000001 425.7 174.96 425.7Q176.42000000000002 425.7 177.26 424.90999999999997Q178.1 424.12 178.36 422.72Z M181.66 423.3Q181.66 422.86 181.76 422.3Q181.96 421.26 182.63 420.27Q183.29999999999998 419.28 184.29999999999998 418.65Q185.29999999999998 418.02 186.42 418.02Q187.18 418.02 187.56 418.31Q187.94 418.6 187.85999999999999 419.1Q187.76 419.74 186.99 420.32Q186.22 420.9 185.04 421.29999999999995Q183.85999999999999 421.7 182.56 421.84L182.6 421.58Q184.32 421.34 185.32999999999998 420.76Q186.34 420.18 186.34 419.24Q186.34 418.92 186.09 418.74Q185.84 418.56 185.48 418.56Q184.62 418.56 184.03 419.43Q183.44 420.3 183.22 421.64Q183.1 422.24 183.1 422.8Q183.1 424.02 183.64 424.76Q184.18 425.5 185.18 425.5Q186.29999999999998 425.5 187.14 424.84H187.16Q187.22 424.84 187.26999999999998 424.9Q187.32 424.96 187.28 425.02Q185.85999999999999 426.24 184.29999999999998 426.24Q182.98 426.24 182.32 425.42Q181.66 424.6 181.66 423.3Z M188.92000000000002 423.22Q188.92000000000002 422.78 189.02 422.14Q189.24 420.96 189.87 420.02Q190.5 419.08 191.4 418.54999999999995Q192.3 418.02 193.3 418.02Q194.58 418.02 195.27 418.85Q195.96 419.68 195.96 421.04Q195.96 421.56 195.84 422.14Q195.58 423.4 194.91000000000003 424.34Q194.24 425.28 193.34 425.78Q192.44 426.28 191.5 426.28Q190.26000000000002 426.28 189.59000000000003 425.42999999999995Q188.92000000000002 424.58 188.92000000000002 423.22ZM194.44 423.02Q194.56 422.38 194.56 421.72Q194.56 420.38 194.07 419.44Q193.58 418.5 192.68 418.5Q191.92000000000002 418.5 191.29000000000002 419.24Q190.66 419.98 190.42000000000002 421.28Q190.3 421.9 190.3 422.56Q190.3 423.92 190.8 424.85Q191.3 425.78 192.20000000000002 425.78Q192.98000000000002 425.78 193.59000000000003 425.03999999999996Q194.20000000000002 424.3 194.44 423.02Z M195.82 429.62Q195.82 428.68 196.64999999999998 427.96000000000004Q197.48 427.24 199.12 426.36L199.26 426.52Q198.58 426.94 198.17000000000002 427.24Q197.76 427.54 197.45999999999998 427.99Q197.16 428.44 197.16 429.04Q197.16 429.92 197.91 430.48Q198.66 431.04 199.85999999999999 431.04Q200.88 431.04 201.43 430.58000000000004Q201.98 430.12 201.98 429.44Q201.98 428.94 201.68 428.56Q201.38 428.18 200.95999999999998 427.92Q200.54 427.66 199.8 427.26Q198.85999999999999 426.8 198.39 426.42Q197.92 426.04 197.92 425.52Q197.92 425.04 198.29 424.61Q198.66 424.18 199.46 423.54L199.66 423.7Q199.42 423.82 199.24 424.11Q199.06 424.4 199.06 424.68Q199.06 425.14 199.49 425.47Q199.92 425.8 200.82 426.26Q201.94 426.82 202.55 427.33Q203.16 427.84 203.16 428.66Q203.16 429.46 202.57 430.14Q201.98 430.82 201.0 431.22Q200.02 431.62 198.88 431.62Q197.46 431.62 196.64 431.03999999999996Q195.82 430.46 195.82 429.62ZM197.68 421.8Q197.68 421.4 197.76 421.08Q198.0 419.82 198.97 418.99Q199.94 418.16 201.16 418.16Q202.14 418.16 202.68 418.76Q203.22 419.36 203.22 420.32Q203.22 420.74 203.14 421.08Q202.96 421.96 202.44 422.63Q201.92 423.3 201.20999999999998 423.67Q200.5 424.04 199.76 424.04Q198.78 424.04 198.23000000000002 423.40999999999997Q197.68 422.78 197.68 421.8ZM201.85999999999999 421.52Q201.92 421.18 201.92 420.8Q201.92 419.88 201.6 419.21000000000004Q201.28 418.54 200.68 418.54Q200.12 418.54 199.65 419.15999999999997Q199.18 419.78 199.06 420.68Q199.0 421.06 199.0 421.44Q199.0 422.36 199.34 423.0Q199.68 423.64 200.26 423.64Q200.82 423.64 201.26999999999998 423.06Q201.72 422.48 201.85999999999999 421.52ZM204.46 418.12Q204.56 418.12 204.56 418.38Q204.56 418.66 204.47 418.95000000000005Q204.38 419.24 204.3 419.2Q203.8 418.88 203.02 418.88Q202.4 418.88 201.92 419.08L201.9 418.94Q202.5 418.56 203.19 418.34000000000003Q203.88 418.12 204.46 418.12Z M210.5 418.1Q210.92 418.1 211.3 418.4Q211.68 418.7 211.68 419.08Q211.68 419.4 211.47 419.63Q211.26 419.86 210.94 419.86Q210.72 419.86 210.57999999999998 419.77Q210.44 419.68 210.28 419.5Q210.18 419.4 210.07 419.31Q209.96 419.22 209.82 419.22Q209.42 419.22 208.83999999999997 420.35Q208.26 421.48 207.75 423.06Q207.24 424.64 207.02 425.82L206.82 425.8Q207.14 424.1 207.71999999999997 422.31Q208.29999999999998 420.52 209.02999999999997 419.31Q209.76 418.1 210.5 418.1ZM205.72 426.02Q205.74 425.9 205.85000000000002 425.4Q205.96 424.9 206.02 424.52L206.74 420.58Q206.82 420.12 206.82 419.74Q206.82 418.94 206.38 418.94Q205.96 418.94 205.2 419.7Q205.18 419.72 205.14 419.72Q205.07999999999998 419.72 205.04 419.65Q205.0 419.58 205.04 419.54Q205.68 418.8 206.22 418.45000000000005Q206.76 418.1 207.28 418.1Q207.7 418.1 207.89999999999998 418.36Q208.1 418.62 208.1 419.24Q208.1 419.72 207.98 420.48L207.02 425.82Q206.98 425.98 206.77999999999997 426.07000000000005Q206.57999999999998 426.16 206.24 426.16Q205.72 426.16 205.72 426.02Z M212.22 424.76Q212.22 424.58 212.26 424.18Q212.45999999999998 422.8 213.32999999999998 421.35Q214.2 419.9 215.38 418.96Q216.55999999999997 418.02 217.6 418.02Q218.23999999999998 418.02 218.75 418.38Q219.26 418.74 219.32 419.44L218.35999999999999 418.86Q218.64 418.82 218.98999999999998 418.53Q219.33999999999997 418.24 219.48 417.86Q219.51999999999998 417.82 219.55999999999997 417.82Q219.61999999999998 417.82 219.67999999999998 417.85Q219.73999999999998 417.88 219.72 417.9L218.55999999999997 424.22Q218.5 424.54 218.5 424.76Q218.5 425.32 218.82 425.32Q219.26 425.32 220.07999999999998 424.46Q220.1 424.44 220.14 424.44Q220.2 424.44 220.23999999999998 424.51Q220.27999999999997 424.58 220.23999999999998 424.62Q219.57999999999998 425.4 219.04 425.78999999999996Q218.5 426.18 218.0 426.18Q217.6 426.18 217.41 425.94Q217.22 425.7 217.22 425.18Q217.22 424.86 217.32 424.22L217.79999999999998 421.42L218.17999999999998 421.08Q217.61999999999998 422.62 216.82999999999998 423.78999999999996Q216.04 424.96 215.15999999999997 425.61Q214.27999999999997 426.26 213.48 426.26Q212.88 426.26 212.55 425.89Q212.22 425.52 212.22 424.76ZM217.94 420.6Q218.0 420.32 218.0 420.08Q218.0 419.52 217.7 419.16999999999996Q217.39999999999998 418.82 216.85999999999999 418.82Q216.2 418.82 215.51999999999998 419.37Q214.83999999999997 419.92 214.32 420.9Q213.79999999999998 421.88 213.61999999999998 423.06Q213.54 423.7 213.54 423.9Q213.54 425.12 214.38 425.12Q215.05999999999997 425.12 215.80999999999997 424.42Q216.55999999999997 423.72 217.14999999999998 422.66Q217.73999999999998 421.6 217.94 420.6Z M221.33999999999997 424.32Q221.33999999999997 423.88 221.42 423.48Q221.67999999999998 422.06 222.51999999999998 420.8Q223.35999999999999 419.54 224.51999999999998 418.78Q225.67999999999998 418.02 226.79999999999998 418.02Q227.43999999999997 418.02 227.89999999999998 418.36Q228.35999999999999 418.7 228.42 419.36L227.53999999999996 421.08Q226.57999999999998 423.46 225.42 424.86Q224.26 426.26 223.01999999999998 426.26Q222.29999999999998 426.26 221.82 425.78999999999996Q221.33999999999997 425.32 221.33999999999997 424.32ZM227.31999999999996 420.12Q227.31999999999996 419.5 226.95999999999998 419.15999999999997Q226.59999999999997 418.82 225.99999999999997 418.82Q224.79999999999998 418.82 223.90999999999997 419.79999999999995Q223.01999999999998 420.78 222.71999999999997 422.58Q222.64 423.04 222.64 423.5Q222.64 424.34 222.94 424.75Q223.23999999999998 425.16 223.77999999999997 425.16Q224.64 425.16 225.45 424.23Q226.26 423.3 226.78999999999996 422.07Q227.31999999999996 420.84 227.31999999999996 420.12ZM226.48 425.22Q226.48 424.82 226.59999999999997 424.22L228.53999999999996 413.8Q228.57999999999998 413.62 228.57999999999998 413.34Q228.57999999999998 412.78 228.15999999999997 412.78Q227.85999999999999 412.78 227.21999999999997 413.08H227.2Q227.11999999999998 413.08 227.08999999999997 412.97Q227.05999999999997 412.86 227.14 412.84L229.89999999999998 411.5H229.93999999999997Q230.01999999999998 411.5 230.07999999999998 411.56Q230.14 411.62 230.11999999999998 411.66L227.81999999999996 424.22Q227.76 424.54 227.76 424.76Q227.76 425.32 228.11999999999998 425.32Q228.31999999999996 425.32 228.61999999999998 425.1Q228.92 424.88 229.35999999999999 424.46Q229.39999999999998 424.42 229.43999999999997 424.42Q229.49999999999997 424.42 229.53999999999996 424.49Q229.57999999999998 424.56 229.51999999999998 424.62Q228.81999999999996 425.42 228.29999999999995 425.8Q227.77999999999997 426.18 227.26 426.18Q226.85999999999999 426.18 226.67 425.95000000000005Q226.48 425.72 226.48 425.22Z" fill="#5e2129"/>
+</symbol></svg><header><div class="wrap nav"><a class="brand" href="#pocetna" aria-label="SLC – početna"><svg><use href="#slc"/></svg><span>Skin Longevity Club</span></a><nav><a href="#tretmani" data-nav="tretmani">Tretmani</a><a href="#cenovnik" data-nav="cenovnik">Cenovnik</a><a href="#clanstvo" data-nav="clanstvo">Članstvo</a><a href="#o-klubu" data-nav="o-klubu">O klubu</a><a href="#kontakt" data-nav="kontakt">Kontakt</a><a class="btn" href="#kontakt">Zakaži termin</a></nav></div></header><main class="view on" id="pocetna">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Skin Longevity Club · Vračar, Beograd</span>
+    <h1>Klub koji je <em>vaše lice</em> čekalo.</h1>
+    <p>Iskusan tim, pažljivo izabrana kozmetika i tretmani posle kojih se razlika vidi. Dođite na jedan tretman ili postanite deo kluba.</p>
+    <div class="cta"><a class="btn" href="#kontakt">Zakažite tretman</a><a class="btn ghost" href="#clanstvo">Postanite deo kluba</a></div>
+  </div>
+  <div class="seal" aria-hidden="true">
+    <svg class="ring" viewBox="0 0 400 400"><defs><path id="circ" d="M200,200 m-178,0 a178,178 0 1,1 356,0 a178,178 0 1,1 -356,0"/></defs>
+      <circle cx="200" cy="200" r="196" fill="none" stroke="#DCCFC4"/>
+      <text><textPath href="#circ" textLength="1105">Skin Longevity Club · Vračar · Beograd · Skin Longevity Club · </textPath></text></svg>
+    <svg class="logo"><use href="#slc"/></svg>
+  </div>
+</div></section>
+<section class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Naš pristup</span><h2>Dugovečnost kože: zdrava, čvrsta i blistava, godinama.</h2></div>
+  <p>Skin longevity znači negovati kožu tako da lepo izgleda i danas i u godinama koje dolaze. Svaki tretman kod nas radi iskusan tim, sa kozmetikom i aparatima koje smo birali po jednom merilu: rezultat.</p></div>
+  <div class="pillars">
+    <div><h3>Rezultat</h3><p>Radimo tretmane sa proverenim efektom, posle kojih se razlika na koži vidi i oseti.</p></div>
+    <div><h3>Iskustvo</h3><p>Iskusan tim bira pravi tretman za vašu kožu i vaš cilj, bilo da dolazite jednom ili redovno.</p></div>
+    <div><h3>Klub</h3><p>Za one koji žele više: članstvo sa ličnim planom, svojim timom i povoljnijom cenom.</p></div>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Šta vas čeka</span><h2>Izaberite odakle krećete.</h2></div><p>Tretman lica, sa dodatkom ili bez, ili članstvo u klubu. Sve počinje prvim dolaskom.</p></div>
+  <div class="doors">
+    <a class="door" href="#tretmani"><h3>Biološki tretmani lica</h3><p>Limfna drenaža ili skulpturalna masaža lica, uz serume i maske francuske luksuzne kozmetike Anne Semonin.</p><span>Pogledajte tretmane →</span></a>
+    <a class="door" href="#tretmani"><h3>Tretmani aparatima</h3><p>Hidradermoabrazija, mezoporacija, Face Gym i LED svetlo, za čistoću, hidrataciju i čvrstinu kože lica.</p><span>Pogledajte tretmane →</span></a>
+    <a class="door" href="#tretmani"><h3>Dodatak</h3><p>Limfna drenaža tela i EMS tela: opuštanje, lakoća i tonus, pre ili posle tretmana lica.</p><span>Pogledajte tretmane →</span></a>
+    <a class="door" href="#clanstvo"><h3>Članstvo</h3><p>Tri nivoa članstva: tretmani po planu, tim koji vas poznaje i niža cena.</p><span>Upoznajte klub →</span></a>
+  </div>
+</div></section><section class="close"><div class="wrap"><h2>Zakažite prvi dolazak.</h2><a class="btn light" href="#kontakt">Kontakt i zakazivanje</a></div></section></main><main class="view" id="tretmani">
+<section class="ph"><div class="wrap"><span class="eyebrow">Tretmani</span><h1>Tretmani izabrani za <em>vaš cilj</em>.</h1>
+<p>Tretmani lica, rukama i aparatima, i dodatak koji ih upotpunjuje. Dođite na jedan kad god poželite; članovi kluba iste tretmane dobijaju po nižoj ceni.</p></div></section>
+<section class="band"><div class="wrap two">
+  <div><span class="eyebrow">Francuska luksuzna kozmetika od 1985.</span><h2 class="h2">Biološki tretmani lica.</h2>
+    <p>Anne Semonin Paris je kozmetika iz spa centara luksuznih hotela sa pet zvezdica.</p>
+    <p>Svaki tretman spaja limfnu drenažu ili skulpturalnu masažu lica sa serumima i maskama izabranim za vaš cilj. Protokol se prilagođava potrebama vaše kože, a radi ga stručnjak obučen po njihovoj metodi.</p>
+    <div class="cta"><a class="btn ghost" href="#cenovnik">Svi tretmani i cene</a></div></div>
+  <ul class="menu">
+    <li><b>Made to measure</b><span>60 min</span><i>8.500 din</i><small>Tretman lica potpuno prilagođen stanju kože.</small></li>
+    <li><b>Cryo Time Freeze</b><span>75 min</span><i>11.000 din</i><small>Efekat krioterapije: svežina, sjaj i zategnutiji izgled.</small></li>
+    <li><b>Skin Renewal Therapy</b><span>75 min</span><i>13.500 din</i><small>Obnova kože i ujednačen ten uz voćne kiseline.</small></li>
+    <li><b>Precious Pearl Ultra Lift</b><span>90 min</span><i>18.500 din</i><small>Ekstrakti bisera i lifting masaža za elastičnost i blistavost.</small></li>
+    <li><b>Miracle Eyes</b><span>45 min</span><i>7.000 din</i><small>Tretman predela oko očiju: podočnjaci i nadutost.</small></li>
+  </ul>
+</div></section>
+<section><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Tehnologija</span><h2>Tretmani aparatima.</h2></div><p>Za čistoću, hidrataciju i čvrstinu kože. Mogu se raditi samostalno ili uz biološki tretman.</p></div>
+  <div class="tr tr4">
+    <article><span class="k">Čistoća i sjaj</span><h3>Hidradermoabrazija</h3><p>Dubinsko čišćenje, piling, ekstrakcija vrtlogom vode i infuzija seruma u jednom tretmanu.</p></article>
+    <article><span class="k">Hidratacija</span><h3>Mezoporacija</h3><p>Unos hijalurona, peptida i vitamina C bez igle, izabranih prema stanju vaše kože.</p></article>
+    <article><span class="k">Čvrstina i kontura</span><h3>Face Gym</h3><p>EMS i radiofrekvencija istovremeno: rad na mišićima lica i čvrstini kože. Dvadeset minuta.</p></article>
+    <article><span class="k">Umirenje i oporavak</span><h3>LED svetlo</h3><p>Svetlosna terapija uz toplu ili hladnu paru, samostalno ili kao završetak tretmana.</p></article>
+  </div>
+</div></section>
+<section class="band"><div class="wrap two">
+  <div><span class="eyebrow">Upoznavanje kože</span><h2 class="h2">Analiza kože i pregled.</h2>
+    <p>Stručnjak pregleda vašu kožu i snima je analizatorom MEICET Pro-A. Snimci pod više vrsta svetla pokazuju pore, pigment, bore, crvenilo i UV oštećenja.</p>
+    <p>Na kraju dobijate preporuku nege: koji tretmani i koji proizvodi za kuću odgovaraju vašoj koži.</p></div>
+  <ul class="menu">
+    <li><b>Analiza kože, prva</b><i>5.000 din</i><small>Snimanje analizatorom i preporuka profesionalne i kućne nege.</small></li>
+    <li><b>Analiza kože, kontrolna</b><i>3.500 din</i><small>Ponovno snimanje i poređenje sa prethodnim.</small></li>
+    <li><b>Za članove kluba</b><i>50 % povoljnije</i><small>Početna analiza je za članove upola cene. Na nivoima Signature i Timeless kontrolna analiza svakih 6 nedelja uključena je u članstvo.</small></li>
+  </ul>
+</div></section>
+<section><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Za kožu celog tela, a time i lica</span><h2>Dodatak.</h2></div><p>Limfna drenaža neguje kožu celog tela, a time i kožu lica. Zato je deo ponude kluba posvećenog licu.</p></div>
+  <div class="tr tr2">
+    <article><span class="k">Opuštanje i blagostanje</span><h3>Limfna drenaža tela</h3><p>Potpuno opuštanje i osećaj blagostanja u celom telu: lakše noge, manje otoka, mirniji dan. Limfni sistem održava kožu u ravnoteži, a istraživanja pokazuju da s godinama slabi, na telu i na licu. Drenaža ga podstiče spolja, pa najviše daje kada se radi redovno.</p></article>
+    <article><span class="k">Tonus</span><h3>EMS tela</h3><p>Elektrostimulacija mišića za čvršće i zategnutije telo.</p></article>
+  </div>
+  <p class="note">SLC je nemedicinski salon. Ne postavljamo dijagnoze i ne radimo medicinske zahvate; za stanja koja to traže uputićemo vas dermatologu.</p>
+</div></section><section class="close"><div class="wrap"><h2>Zakažite prvi dolazak.</h2><a class="btn light" href="#kontakt">Kontakt i zakazivanje</a></div></section></main><main class="view" id="cenovnik">
+<section class="ph"><div class="wrap"><span class="eyebrow">Cenovnik</span><h1>Sve cene na <em>jednom mestu</em>.</h1>
+<p>Cene važe za pojedinačne dolaske. Članovi kluba imaju tretmane po planu, po ceni nižoj od zbira pojedinačnih tretmana.</p></div></section>
+<section class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Francuska luksuzna kozmetika od 1985.</span><h2>Biološki tretmani lica.</h2></div><p>Rade se kozmetikom Anne Semonin Paris. Na nivou Timeless jedan biološki tretman mesečno uključen je u članstvo.</p></div>
+  <div class="scroll"><table class="pl"><tr><th>Tretman</th><th>Trajanje</th><th>Cena</th></tr><tr class="g"><td colspan="3">Biološki tretmani po meri</td></tr><tr><td>Made to measure</td><td>60 min</td><td>8.500 din</td></tr><tr><td>Oligo Skin Protect, detoks i balans</td><td>60 min</td><td>8.500 din</td></tr><tr><td>Age Defend, učvršćivanje</td><td>60 min</td><td>8.500 din</td></tr><tr><td>Soothing Skin Saviour, umirenje</td><td>60 min</td><td>8.500 din</td></tr><tr><td>Detoxifying, detoks i drenaža</td><td>60 min</td><td>8.500 din</td></tr><tr><td>White Star, ujednačen ten</td><td>60 min</td><td>8.500 din</td></tr><tr class="g"><td colspan="3">Napredni biološki tretmani</td></tr><tr><td>Marine Mineral Purifier</td><td>75 min</td><td>11.000 din</td></tr><tr><td>Oligo Skin Protect sa detoks maskom</td><td>75 min</td><td>11.000 din</td></tr><tr><td>Cryo Time Freeze</td><td>75 min</td><td>11.000 din</td></tr><tr><td>Skin Renewal Therapy</td><td>75 min</td><td>13.500 din</td></tr><tr><td>Naturaceutical</td><td>75 min</td><td>15.000 din</td></tr><tr><td>White Star Advanced</td><td>75 min</td><td>16.000 din</td></tr><tr><td>White Star Advanced sa čišćenjem lica</td><td>120 min</td><td>17.500 din</td></tr><tr class="g"><td colspan="3">Vrhunski biološki tretmani</td></tr><tr><td>Haute Couture Experience</td><td>90 min</td><td>14.500 din</td></tr><tr><td>Signature Gold Facial Lifting</td><td>90 min</td><td>16.500 din</td></tr><tr><td>Precious Pearl Ultra Lift</td><td>90 min</td><td>18.500 din</td></tr><tr><td>Ultimate Firming & Lifting Gold Facial</td><td>90 min</td><td>18.500 din</td></tr><tr class="g"><td colspan="3">Ekspres tretmani</td></tr><tr><td>Radiance Express</td><td>30 min</td><td>8.000 din</td></tr><tr><td>Miracle Eyes, predeo oko očiju</td><td>45 min</td><td>7.000 din</td></tr><tr><td>Décolleté & Bust Revitalizer</td><td>45 min</td><td>7.000 din</td></tr></table></div>
+  <span class="draft">Nacrt: cene prema preporučenom cenovniku, potvrditi</span>
+</div></section>
+<section><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Nega i tehnologija</span><h2>Tretmani lica.</h2></div><p>Higijenski tretmani, pilinzi i tretmani aparatima, samostalno ili uz biološki tretman.</p></div>
+  <div class="scroll"><table class="pl pl2"><tr><th>Tretman</th><th>Cena</th></tr><tr class="g"><td colspan="2">Higijenski tretmani i pilinzi</td></tr><tr><td>Higijenski tretman<small>Higijensko čišćenje lica bez vakuuma: para, blagi piling, ručno čišćenje, visoka frekvencija i umirujuća maska.</small></td><td>8.000 din</td></tr><tr><td>Hemijski piling<small>Površinski piling kiselinama prema tipu kože, umirujuća maska i SPF.</small></td><td>8.000 din</td></tr><tr class="g"><td colspan="2">Hidradermoabrazija</td></tr><tr><td>Hydra Clean<small>Para, piling, vakuum, ručno čišćenje po potrebi i umirujuća maska.</small></td><td>9.000 din</td></tr><tr><td>Hydra Glow<small>Sve iz Clean, plus serum po meri kože unet ultrazvukom, hlađenje i maska.</small></td><td>10.500 din</td></tr><tr><td>Hydra Signature<small>Sve iz Glow, plus RF zatezanje i LED svetlo.</small></td><td>13.500 din</td></tr><tr class="g"><td colspan="2">Mezoporacija</td></tr><tr><td>Mezo Glow Hijaluron<small>Unos seruma bez igle; hijaluronska kiselina, za suvu kožu.</small></td><td>6.500 din</td></tr><tr><td>Mezo Glow Vitamin C<small>Unos seruma bez igle; vitamin C i niacinamid, za umoran ten.</small></td><td>6.500 din</td></tr><tr><td>Mezo Glow Peptidi<small>Unos seruma bez igle; peptidi, za kožu koja gubi tonus.</small></td><td>6.500 din</td></tr><tr class="g"><td colspan="2">Face Gym</td></tr><tr><td>Face Gym<small>RF i EMS istovremeno: čelo, zona oko očiju, obrazi i kontura brade u jednom tretmanu.</small></td><td>7.500 din</td></tr><tr><td>Face Gym, serija od 4<small>Četiri tretmana, jednom nedeljno.</small></td><td>26.000 din</td></tr><tr class="g"><td colspan="2">LED svetlo</td></tr><tr><td>LED svetlo, samostalno<small>Svetlosni tretman; boja se bira prema koži.</small></td><td>2.000 din</td></tr><tr><td>LED završnica<small>LED kao dodatak uz drugi tretman.</small></td><td>1.500 din</td></tr><tr class="g"><td colspan="2">SLC protokoli</td></tr><tr><td>Protokol Sjaj<small>Hidradermoabrazija, mezoporacija i LED u jednoj poseti.</small></td><td>16.500 din</td></tr><tr><td>Protokol Kontura<small>Face Gym, mezoporacija i LED u jednoj poseti.</small></td><td>13.500 din</td></tr><tr class="g"><td colspan="2">Proširenje</td></tr><tr><td>Vrat i dekolte<small>Hydra ili Mezo tretman proširen na vrat i dekolte.</small></td><td>2.000 din</td></tr></table></div>
+  <h3 class="sub">Frakciona radiofrekvencija</h3>
+  <div class="scroll"><table class="pl4"><tr><th>Regija</th><th>1 tretman</th><th>Serija od 3</th><th>Serija od 5</th></tr><tr><td>Lice</td><td>24.000 din</td><td>60.000 din</td><td>90.000 din</td></tr><tr><td>Lice i vrat</td><td>28.000 din</td><td>69.000 din</td><td>105.000 din</td></tr><tr><td>Lice, vrat i dekolte</td><td>33.000 din</td><td>82.500 din</td><td>125.000 din</td></tr><tr><td>Ciljana zona: oko očiju, oko usana ili manja regija</td><td>14.000 din</td><td>34.500 din</td><td>52.500 din</td></tr></table></div>
+</div></section>
+<section class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Upoznavanje kože</span><h2>Analiza kože.</h2></div><p>Snimanje analizatorom MEICET Pro-A i preporuka nege. Članovima kluba početna analiza je 50 % povoljnija, a na nivoima Signature i Timeless kontrolna analiza svakih 6 nedelja uključena je u članstvo.</p></div>
+  <div class="scroll"><table class="pl pl2"><tr><th>Usluga</th><th>Cena</th></tr><tr><td>Analiza kože, prva<small>Snimanje analizatorom i preporuka profesionalne i kućne nege.</small></td><td>5.000 din</td></tr><tr><td>Analiza kože, kontrolna<small>Ponovno snimanje i poređenje sa prethodnim.</small></td><td>3.500 din</td></tr></table></div>
+</div></section>
+<section><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Opuštanje i blagostanje</span><h2>Dodatak.</h2></div><p>Limfna drenaža tela i EMS tela, uz tretman lica ili samostalno.</p></div>
+  <div class="scroll"><table class="pl pl2"><tr><th>Tretman</th><th>Cena</th></tr><tr><td>Limfna drenaža tela<small>Drenaža celog tela aparatom, sa RF ili bez.</small></td><td>3.500 din</td></tr><tr><td>EMS tela<small>Stimulacija mišića tela.</small></td><td>3.500 din</td></tr></table></div>
+</div></section>
+<section class="band"><div class="wrap two">
+  <div><span class="eyebrow">Kućna nega</span><h2 class="h2">Anne Semonin i kod kuće.</h2></div>
+  <div><p style="margin-top:0">Proizvode iz iste linije možete kupiti u klubu. Stručnjak vam preporučuje ono što odgovara vašoj koži, da efekat tretmana traje i između dolazaka.</p></div>
+</div></section><section class="close"><div class="wrap"><h2>Zakažite prvi dolazak.</h2><a class="btn light" href="#kontakt">Kontakt i zakazivanje</a></div></section></main><main class="view" id="clanstvo">
+<section class="ph"><div class="wrap"><span class="eyebrow">Članstvo</span><h1>Postanite <em>deo kluba</em>.</h1>
+<p>Za one koji žele da im nega kože bude rešena unapred: tretmani po ličnom planu, tim koji vas poznaje i niža cena. Članstvo traje najmanje šest meseci, a posle toga ostajete uz nas koliko god želite.</p></div></section>
+<section class="mem"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Tri nivoa</span><h2>Samo za članove SLC kluba.</h2></div></div>
+  <div class="tiers">
+    <div class="tier"><div class="hd"><h3>Essential</h3><s>19.000 din</s><b>15.500 din</b><small>mesečno</small></div><p>Osnova redovne nege: čista i hidrirana koža.</p>
+      <ul><li>Hydra Clean</li><li>Mezo Glow</li><li>limfna drenaža tela ili EMS tela</li></ul></div>
+    <div class="tier"><div class="hd"><h3>Signature</h3><s>34.000 din</s><b>27.000 din</b><small>mesečno</small></div><p>Nega koja se prati i prilagođava vašoj koži.</p>
+      <ul><li>Hydra Glow</li><li>2 × Mezo Glow</li><li>2 × limfna drenaža tela ili EMS tela</li><li>analiza kože svakih 6 nedelja i personalizacija dalje nege prema napretku</li><li>15 % popusta na Face Gym</li><li>10 % popusta na frakcionu radiofrekvenciju</li></ul></div>
+    <div class="tier"><div class="hd"><h3>Timeless</h3><s>52.000 din</s><b>39.000 din</b><small>mesečno</small></div><p>Najpotpuniji plan za lice i telo.</p>
+      <ul><li>Hydra Signature</li><li>3 × Mezo Glow, na svakih 10 dana</li><li>biološki tretman lica Anne Semonin od 8.500 din po izboru, ili drugi tretman uz doplatu</li><li>2 × limfna drenaža tela ili EMS tela</li><li>analiza kože svakih 6 nedelja i personalizacija dalje nege prema napretku</li><li>25 % popusta na Face Gym</li><li>20 % popusta na frakcionu radiofrekvenciju</li></ul></div>
+  </div>
+  <p class="minterm">Minimalno trajanje članstva: 6 meseci</p>
+  <div class="inc"><h3>Svi članovi dobijaju</h3><ul><li>početnu analizu kože uz 50 % popusta</li><li>lični plan nege</li><li>preporuku kućne nege</li></ul></div>
+  <p class="memnote">Precrtan iznos je zbir cena istih tretmana po cenovniku.</p>
+</div></section>
+<section><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Za članove</span><h2>Vaša koža ima plan, i napredak koji se vidi.</h2></div><p>Na nivoima Signature i Timeless kožu snimamo ponovo svakih 6 nedelja i negu prilagođavamo napretku.</p></div>
+  <ol class="steps">
+    <li><h3>Upoznavanje kože</h3><p>Razgovor sa stručnjakom i snimanje kože analizatorom: pore, pigment, bore, crvenilo, UV oštećenja.</p></li>
+    <li><h3>Lični plan</h3><p>Tretmani i kućna nega izabrani za vašu kožu i ritam koji možete da pratite.</p></li>
+    <li><h3>Tretmani</h3><p>Dolazite po planu. Između dolazaka koristite ono što smo preporučili za kuću.</p></li>
+    <li><h3>Provera</h3><p>Posle 6 nedelja novo snimanje. Vidimo šta se promenilo, pa serum i plan prilagođavamo.</p></li>
+  </ol>
+</div></section><section class="close"><div class="wrap"><h2>Zakažite prvi dolazak.</h2><a class="btn light" href="#kontakt">Kontakt i zakazivanje</a></div></section></main><main class="view" id="o-klubu">
+<section class="ph"><div class="wrap"><span class="eyebrow">O klubu</span><h1>Mesto gde vašu kožu <em>poznaju</em>.</h1>
+<p>SLC – Skin Longevity Club je salon za negu kože na Vračaru. Radimo tretmane lica i tela koji daju rezultat, a onima koji žele više nudimo članstvo sa ličnim planom.</p></div></section>
+<section class="band"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Naš pristup</span><h2>Dugovečnost kože: zdrava, čvrsta i blistava, godinama.</h2></div>
+  <p>Skin longevity znači negovati kožu tako da lepo izgleda i danas i u godinama koje dolaze.</p></div>
+  <div class="pillars">
+    <div><h3>Rezultat</h3><p>Radimo tretmane sa proverenim efektom, posle kojih se razlika na koži vidi i oseti.</p></div>
+    <div><h3>Iskustvo</h3><p>Iskusan tim bira pravi tretman za vašu kožu i vaš cilj, bilo da dolazite jednom ili redovno.</p></div>
+    <div><h3>Klub</h3><p>Za one koji žele više: članstvo sa ličnim planom, svojim timom i povoljnijom cenom.</p></div>
+  </div>
+</div></section>
+<section><div class="wrap two">
+  <div><span class="eyebrow">Tim</span><h2 class="h2">Ljudi koji poznaju vašu kožu.</h2><p>Tretmane rade stručnjaci sa iskustvom i obukom za svaki protokol koji nudimo. Vašu kožu prati isti tim od prvog dolaska.</p></div>
+  <div class="slot">Dopuniti: imena, iskustvo i fotografije članova tima.</div>
+</div></section>
+<section class="band faq"><div class="wrap two">
+  <div><span class="eyebrow">Pitanja</span><h2 class="h2">Pre prvog dolaska.</h2></div>
+  <div>
+    <details open><summary>Mogu li da dođem samo na jedan tretman?</summary><p>Naravno. Svaki tretman zakazujete pojedinačno, bez ikakve obaveze.</p></details>
+    <details><summary>Šta znači skin longevity?</summary><p>Dugovečnost kože: koža koja je zdrava, čvrsta i blistava danas, i koja takva ostaje godinama.</p></details>
+    <details><summary>Šta dobijam kao član?</summary><p>Tretmane po ličnom planu svakog meseca, početnu analizu kože uz 50 % popusta, svoj tim i cenu nižu od zbira pojedinačnih tretmana.</p></details>
+    <details><summary>Koliko traje članstvo?</summary><p>Najmanje šest meseci. Toliko je koži potrebno da pokaže pravu promenu. Posle toga članstvo nastavljate koliko god želite, bez nove obaveze.</p></details>
+    <details><summary>Da li je SLC medicinska ustanova?</summary><p>Nije. SLC je nemedicinski salon za negu kože. Tretmane vode obučeni stručnjaci, a za medicinska pitanja upućujemo dermatologu.</p></details>
+  </div>
+</div></section><section class="close"><div class="wrap"><h2>Zakažite prvi dolazak.</h2><a class="btn light" href="#kontakt">Kontakt i zakazivanje</a></div></section></main><main class="view" id="kontakt">
+<section class="ph"><div class="wrap"><span class="eyebrow">Kontakt</span><h1>Zakažite <em>prvi dolazak</em>.</h1>
+<p>Javite nam se porukom ili pozivom. Dogovorićemo termin, upoznati vašu kožu i predložiti odakle da krenemo.</p></div></section>
+<section class="band"><div class="wrap two">
+  <div><span class="eyebrow">Gde smo</span><h2 class="h2">Vračar, Beograd.</h2><p>Stan u staroj vračarskoj zgradi, uređen kao klub: mirno, bez gužve i bez čekanja.</p></div>
+  <dl>
+    <dt>Ulica</dt><dd class="todo">dopuniti ulicu i broj</dd>
+    <dt>Telefon</dt><dd class="todo">dopuniti broj</dd>
+    <dt>Instagram</dt><dd class="todo">dopuniti nalog</dd>
+    <dt>Radno vreme</dt><dd class="todo">dopuniti</dd>
+  </dl>
+</div></section></main><footer><div class="wrap"><span>SLC – Skin Longevity Club · Vračar, Beograd</span><span>Nemedicinski salon za negu kože</span></div></footer><script>
+const views=[...document.querySelectorAll('.view')];
+function show(){const id=(location.hash||'#pocetna').slice(1);const v=document.getElementById(id);const t=v&&v.classList.contains('view')?v:views[0];
+views.forEach(x=>x.classList.toggle('on',x===t));document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('on',a.dataset.nav===t.id));window.scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+</script></body></html>
